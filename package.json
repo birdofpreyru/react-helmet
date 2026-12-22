@@ -1,6 +1,6 @@
 {
   "name": "@dr.pogodin/react-helmet",
-  "version": "3.3.3",
+  "version": "3.3.4",
   "description": "Thread-safe Helmet for React 19+ and friends",
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
@@ -28,23 +28,30 @@
     "react"
   ],
   "author": "Dr. Sergey Pogodin <doc@pogodin.studio> (https://dr.pogodin.studio)",
+  "funding": [{
+    "type": "github",
+    "url": "https://github.com/sponsors/birdofpreyru"
+  }, {
+    "type": "individual",
+    "url": "https://dr.pogodin.studio/__api__/pay/react-helmet-financial-contribution"
+  }],
   "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/birdofpreyru/react-helmet/issues"
   },
   "homepage": "https://github.com/birdofpreyru/react-helmet#readme",
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
-    "@babel/preset-env": "^8.0.7",
-    "@babel/preset-react": "^8.0.0",
-    "@babel/preset-typescript": "^8.0.7",
-    "@dr.pogodin/eslint-configs": "^0.3.12",
+    "@babel/cli": "^8.1.7",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-react": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.5",
+    "@dr.pogodin/eslint-configs": "^0.4.2",
     "@jest/globals": "^30.5.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@tsconfig/recommended": "^1.0.14",
     "@types/jest": "^30.0.0",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "jest": "^30.5.2",
@@ -52,7 +59,7 @@
     "raf": "^3.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {

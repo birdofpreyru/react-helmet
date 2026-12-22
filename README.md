@@ -17,7 +17,9 @@ successor of now unmaintained and stale
 
 **July 30, 2026**: [**1 million monthly downloads on NPM**](https://www.linkedin.com/pulse/drpogodinreact-helmet-one-million-monthly-downloads-sergey-pogodin--uclse/) 🥳
 
-[![Sponsor](https://raw.githubusercontent.com/birdofpreyru/js-utils/master/.README/sponsor.svg)](https://github.com/sponsors/birdofpreyru)
+[![Sponsor via GitHub](https://raw.githubusercontent.com/birdofpreyru/react-helmet/refs/heads/master/.README/sponsor-github.svg)](https://github.com/sponsors/birdofpreyru)
+&zwnj; &zwnj; &zwnj;
+[![Contribute via Stripe](https://raw.githubusercontent.com/birdofpreyru/react-helmet/refs/heads/master/.README/contribute-stripe.svg)](https://dr.pogodin.studio/__api__/pay/react-helmet-financial-contribution)
 
 ### Sponsored By
 [<img width=36 src="https://avatars.githubusercontent.com/u/17030877?v=4&s=36" />](https://github.com/RigoOnRails)

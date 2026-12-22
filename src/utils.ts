@@ -134,7 +134,8 @@ function getPrimaryProp<T extends keyof HelmetPropArrays>(
 
     // Special rule with link tags, since rel and href are both primary tags,
     // rel takes priority
-    if (primaryProps.includes(key)
+    if (
+      primaryProps.includes(key)
       && !(
         primaryAttributeKey === TAG_PROPERTIES.REL
         && (props[primaryAttributeKey] as string).toLowerCase() === 'canonical'

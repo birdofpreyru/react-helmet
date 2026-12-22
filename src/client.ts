@@ -259,7 +259,8 @@ export function commitTagChanges(
     }
   });
 
-  if (firstRender
+  if (
+    firstRender
     || Object.keys(addedTags).length
     || Object.keys(removedTags).length
   ) {

@@ -57,8 +57,8 @@ export type HelmetDatum<T = ReactNode> = {
 
 export type HelmetHTMLBodyDatum = HelmetDatum<HTMLAttributes<HTMLBodyElement>>;
 
-export type HelmetHTMLElementDatum = HelmetDatum<
-  HTMLAttributes<HTMLHtmlElement>>;
+export type HelmetHTMLElementDatum
+  = HelmetDatum<HTMLAttributes<HTMLHtmlElement>>;
 
 export type HelmetServerState = {
   base: HelmetDatum;
